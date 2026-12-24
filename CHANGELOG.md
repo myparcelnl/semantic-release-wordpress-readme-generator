@@ -3,6 +3,8 @@
 All notable changes to this project will be documented in this file. See
 [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.4.9](https://github.com/myparcelnl/semantic-release-wordpress-readme-generator/compare/v1.4.8...v1.4.9) (2026-12-24)
+
 ## [1.4.8](https://github.com/myparcelnl/semantic-release-wordpress-readme-generator/compare/v1.4.7...v1.4.8) (2026-12-10)
 
 ## [1.4.7](https://github.com/myparcelnl/semantic-release-wordpress-readme-generator/compare/v1.4.6...v1.4.7) (2026-11-18)
